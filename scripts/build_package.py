@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Assemble the build 26663759 package from an externally supplied payload."""
+"""Assemble the build 27377132 package from an externally supplied payload."""
 import argparse
 import hashlib
 import json
@@ -7,8 +7,8 @@ from pathlib import Path
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-STAMP = (2026, 11, 14, 0, 0, 0)
-EXPECTED_ZIP = "001ccd0a1865761444a3034cd007c166a39dc5c113afb1f2e3c46ee3863e6c9f"
+STAMP = (2026, 12, 15, 0, 0, 0)
+EXPECTED_ZIP = "82e538b5f21cfc4dfb9a746287c52479a0831c21e90636e41d8015f4b75eaf25"
 
 
 def digest(data):

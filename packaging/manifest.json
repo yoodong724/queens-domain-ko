@@ -1,19 +1,19 @@
 {
   "format": "koreanpatch-windows-v2/manifest-v1",
-  "game_id": "queens-domain-steam-26663759",
-  "patch_id": "queens-domain-ko-13571",
+  "game_id": "queens-domain-steam-27377132",
+  "patch_id": "queens-domain-ko-13596",
   "requirements": [
     {
       "path": "version.txt",
-      "sha256": "5dc3614f61d8d4b8033e2501105f410e83cc4acabe7b838d693b6f49a97fc68b"
+      "sha256": "d951b35953743bc7880b6a63944a0cfbfbcf7b1037500bb3b9fed0e1f567b072"
     },
     {
       "path": "QueensDomain/Content/Paks/QueensDomain-WindowsNoEditor.pak",
-      "sha256": "f394b1507e52b2d6d749dd742e8f3a30f3bc6c028f93ab9fe16e69f581decc67"
+      "sha256": "c7945bc34b9c4a9b02a0514a9b063eaf8d76f556794ce215a44a2cee8bb574b4"
     },
     {
       "path": "QueensDomain/Binaries/Win64/QueensDomain-Win64-Shipping.exe",
-      "sha256": "d6c8e0b638e1c67a321d14e548bf08366be00db9dd0c637e700f1d774869a2d1"
+      "sha256": "064e348330969694e64cfe7dfeb6d8dae132dbc6ff84299b47378796dae50ca0"
     }
   ],
   "operations": [
@@ -21,9 +21,9 @@
       "kind": "add",
       "path": "QueensDomain/Content/Paks/queens-domain-ko_P.pak",
       "before_sha256": null,
-      "payload": "payload/ko-ja-13571_P.pak",
-      "payload_sha256": "5464b5197e2d93bbf4e8bde71676f6f50e424cb2f0ede06450c204d410192d09",
-      "after_sha256": "5464b5197e2d93bbf4e8bde71676f6f50e424cb2f0ede06450c204d410192d09"
+      "payload": "payload/ko-ja-13596_P.pak",
+      "payload_sha256": "c171291cd1f12397a1ed029d890d2345a8d20d33aaa11e38e05ff48a3b26cefb",
+      "after_sha256": "c171291cd1f12397a1ed029d890d2345a8d20d33aaa11e38e05ff48a3b26cefb"
     }
   ],
   "runtime_preconditions": {
@@ -33,7 +33,7 @@
   },
   "verification_scope": {
     "payload": "Hahmlet Bold replaces seven shared font faces; the Rockwell and Silver copies carry the vertical metrics of the faces they replace; four Korean image textures use Hahmlet Black.",
-    "installer": "Same runtime as the previous build 26356968 patch; targets build 26663759 (game 13571).",
-    "coverage": "The challenge menu Confirm text reference was updated for build 26663759. Screens that were checked are listed in the release notes; other screens, resolutions and languages remain unverified."
+    "installer": "Windows 11, Steam build 27377132 (13596).",
+    "coverage": "Korean replaces Japanese. Limited menu testing only."
   }
 }
